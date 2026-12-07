@@ -1,0 +1,14 @@
+.git
+.gitignore
+.gradle
+.idea
+.kotlin
+.env
+.env.*
+build
+docs
+report
+skills
+*.iml
+*.md
+sql
